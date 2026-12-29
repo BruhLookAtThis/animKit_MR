@@ -1,3 +1,11 @@
+THIS PROJECT HAS BEEN LARGELY ABANDONED
+--------------------------------------------------------------
+1. A new tool, [Rivals UI Editor](<https://github.com/0xSaturno/rivals-ui-editor>), made by **0xSaturno** (the creator of [ProjectGalacta](<https://github.com/0xSaturno/ProjectGalacta>), will replace animKit for most, if not all of yall. 
+2. It offers a much easier, faster, and smoother animated (+static) UI modding experience than animKit, so please give it a try when you can
+3. This page will remain up though, in case we need to fall back to animKit for some reason in the future
+
+--------------------------------------------------------------
+
 # animKit_MR
 Animated Icon/Spray modding kit for Marvel Rivals
 
